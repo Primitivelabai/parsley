@@ -77,3 +77,7 @@ The desktop uses Windows WebView2. Run `parsley-desktop.exe --classic` for the n
 [MIT](LICENSE). Geist and Geist Mono use the [SIL Open Font License](ui/OFL-LICENSE.txt).
 
 <p align="center"><img src="docs/sprig.svg" width="32" height="32" alt=""></p>
+
+---
+
+<p align="center"><a href="https://github.com/Primitivelabai">primitive ai labs</a> · <a href="https://primitiveai.com.au/showcase">Project showcase</a> · <a href="https://primitiveai.com.au/science">Science</a></p>
